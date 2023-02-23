@@ -1,0 +1,1 @@
+ - [TLDR About License](https://tldrlegal.com)

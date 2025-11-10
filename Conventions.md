@@ -1,2 +1,2 @@
-- Commit convention
-- https://www.conventionalcommits.org/en/v1.0.0/
+# Commit
+* https://www.conventionalcommits.org/en/v1.0.0/

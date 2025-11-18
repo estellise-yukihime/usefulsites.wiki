@@ -2,8 +2,8 @@
 * [Git Cheat Sheet](https://git-scm.com/cheat-sheet)
 
 # Bash
-* [Bash Cheat Sheet](https://devhints.io/bash)
-* [Bash Cheat Sheet](https://quickref.me/bash.html)
+* [Bash Cheat Sheet - devhints](https://devhints.io/bash)
+* [Bash Cheat Sheet - quickref](https://quickref.me/bash.html)
 
 # Powershell
 * [Basic Powershell Commands](https://devblogs.microsoft.com/scripting/table-of-basic-powershell-commands/)

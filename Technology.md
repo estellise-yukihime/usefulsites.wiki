@@ -3,6 +3,7 @@
 
 # Bash
 * [Bash Cheat Sheet](https://devhints.io/bash)
+* [Bash Cheat Sheet](https://quickref.me/bash.html)
 
 # Powershell
 * [Basic Powershell Commands](https://devblogs.microsoft.com/scripting/table-of-basic-powershell-commands/)

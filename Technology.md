@@ -1,6 +1,9 @@
 # Git
 * [Git Cheat Sheet](https://git-scm.com/cheat-sheet)
 
+# Bash
+* [Bash Cheat Sheet](https://devhints.io/bash)
+
 # Powershell
 * [Basic Powershell Commands](https://devblogs.microsoft.com/scripting/table-of-basic-powershell-commands/)
 * [Powershell 7.3 Commands](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.management/?view=powershell-7.3)

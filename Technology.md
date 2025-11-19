@@ -2,18 +2,18 @@
 * [Benchmarking](https://github.com/dotnet/BenchmarkDotNet)
 
 # Linux
-* [Linux Cheat Sheet](https://linux-commands.labex.io/)
+* [Cheat Sheet](https://linux-commands.labex.io/)
 
 # Bash
-* [Bash Cheat Sheet - devhints](https://devhints.io/bash)
-* [Bash Cheat Sheet - quickref](https://quickref.me/bash.html)
+* [Cheat Sheet - devhints](https://devhints.io/bash)
+* [Cheat Sheet - quickref](https://quickref.me/bash.html)
 
 # Vim
 * [Cheat Sheet - devhints](https://devhints.io/vim)
 * [Cheat Sheet - rtorr](https://vim.rtorr.com/)
 
 # Git
-* [Git Cheat Sheet](https://git-scm.com/cheat-sheet)
+* [Cheat Sheet](https://git-scm.com/cheat-sheet)
 
 # GitHub
 * [Markdown Basic Syntax](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax#lists)
